@@ -23,4 +23,42 @@ Gets all Joinable Nations.
 * Option server: String
 > Returns Array
 
+## Player Provider:
+
+### api.player.getPlayer(name, { server: "Nations" });
+Get's player data.
+* Option server: String
+* Option name: String
+> Returns Object
+
+### api.player.getOnlinePlayers(includeResidentInfo = true, { server: "Nations" });
+Get's all of Online players
+* Option server: String
+* Option includeResidentInfo: Boolean Default -> true
+> Returns Object
+
+### api.player.getResidents({ server: "Nations" });
+Get all of Towns Residents.
+* Option server: String
+> Returns Object
+
+### api.player.getAllPlayers({ server: "Nations" });
+Get's all of players.
+* Option server: String
+> Returns Object
+
+### api.player.getPlayer(name, { server: "Nations" });
+Get's player.
+* Option server: String
+* Option name: String
+> Returns Object
+
+### api.player.getOnlinePlayerData({ server: "Nations" });
+Get's Online Player data.
+* Option server: String
+> Returns Object
+
+
+
+
 
