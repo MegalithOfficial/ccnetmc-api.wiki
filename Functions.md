@@ -58,6 +58,21 @@ Get's Online Player data.
 * Option server: String
 > Returns Object
 
+## Server Provider:
+
+### api.server.getServerData();
+Get's Minecraft server data.
+> Returns Object
+
+### api.server.getServerPlayerCount();
+Get's Server online player Amount.
+> Returns Object
+
+### api.player.getPlayerData({ server: "Nations" });
+Get's Player data.
+* Option server: String
+> Returns Object
+
 
 
 
